@@ -1,0 +1,20 @@
+# Colab-friendly config: smaller batch/model for T4 GPU
+learning_rate: 0.0005
+batch_size: 8
+test_batch_size: 16
+epochs: 15
+dropout: 0.1
+weight_decay: 0.0001
+k: 5
+ninp: 128
+nlayers: 4
+nclass: 2
+ntoken: 5
+nhead: 4
+use_flip_aug: true
+pairwise_dimension: 32
+use_triangular_attention: false
+max_seq_len: 512
+# Data paths (override in Colab: /content/... or Kaggle input)
+input_dir: "./data"
+output_dir: "./outputs"
